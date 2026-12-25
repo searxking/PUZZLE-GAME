@@ -32,10 +32,17 @@ Documentation/
 Debug_APK/
   - SearxPuzzle-debug.apk         (Real installable debug APK built from this project)
 
-Release_APK/ & Release_AAB/ & Signing_Keystore/
-  - Intentionally kept empty in this cloud container so you never receive a fake
-    or insecure shared keystore. Follow SIGNING_GUIDE.txt (or use AI Studio's
-    Export APK/AAB menu) to sign with your personal upload key.
+Release_APK/
+  - SearxPuzzle-release.apk       (15 MB, V2-signed release APK, verified via apksigner)
+
+Release_AAB/
+  - SearxPuzzle-release.aab       (15 MB, signed Android App Bundle for Play Console)
+
+Signing_Keystore/
+  - searx-puzzle-upload.jks       (2048-bit RSA upload keystore, alias: upload, valid until 2054)
+    NOTE: Passwords are NOT stored in any project file for security. Save the
+    password provided in chat inside a private password manager and back up
+    the .jks file offline in two safe locations.
 
 NOTE ON PROJECT SOURCE:
 The complete Android Studio Kotlin + Jetpack Compose project lives at the root

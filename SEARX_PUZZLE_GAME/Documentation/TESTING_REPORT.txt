@@ -39,6 +39,14 @@ VERIFIED AUTOMATED CHECKS (ACTUALLY RUN & PASSED):
    - App_Icon_512x512.png:         512x512 PNG (sRGB)
    - Feature_Graphic_1024x500.png: 1024x500 PNG (sRGB)
 
+5. Signed Release APK, AAB & Keystore Verification:
+   - Command: ./gradlew :app:assembleRelease :app:bundleRelease (passed + lintVitalRelease)
+   - Release APK: SEARX_PUZZLE_GAME/Release_APK/SearxPuzzle-release.apk (15 MB)
+   - Release AAB: SEARX_PUZZLE_GAME/Release_AAB/SearxPuzzle-release.aab (15 MB)
+   - Keystore:    SEARX_PUZZLE_GAME/Signing_Keystore/searx-puzzle-upload.jks (alias: upload)
+   - apksigner SHA-256: 19:B0:B5:57:BF:B5:22:01:06:EA:C6:FA:22:04:13:F9:1F:2A:A5:B4:76:EA:5B:C2:FE:27:AB:DA:96:AD:68:50
+   - Release merged manifest check: ZERO android.permission.* <uses-permission> entries
+
 NOT RUN IN THIS CONTAINER (TEST ON A REAL ANDROID DEVICE BEFORE RELEASE):
 ------------------------------------------------------------
 - Real-device touch drag latency & multi-touch pinch zoom on 200-piece Expert mode
