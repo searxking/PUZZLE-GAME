@@ -1,0 +1,84 @@
+============================================================
+GOOGLE PLAY CONSOLE — STORE LISTING COPY (SEARX PUZZLE)
+============================================================
+
+[APP TITLE] (Max 30 characters — Play Policy compliant: no ALL CAPS / emojis / buzzwords)
+Searx Puzzle
+
+(Length: 12 / 30 characters)
+
+------------------------------------------------------------
+[SHORT DESCRIPTION] (Max 80 characters)
+Offline photo jigsaw puzzles with Animals & Humans, 12–200 interlocking pieces.
+
+(Length: 79 / 80 characters)
+
+------------------------------------------------------------
+[FULL DESCRIPTION] (Max 4000 characters)
+Relax, focus, and piece together vivid photography with Searx Puzzle — a sleek, dark neon photo jigsaw puzzle game built to work 100% offline with zero Android permissions.
+
+Explore two curated photography galleries:
+• Animals — Lions, kittens, puppies, elephants, horses, tropical parrots, pandas, dolphins, and iridescent butterflies.
+• Humans — Family-friendly scenes featuring families, traditional outfits, athletes, chefs, children, friends, fashion, portraits, and musicians.
+
+Authentic Interlocking Jigsaw Gameplay
+Every puzzle slices real high-resolution bundled WebP photographs into true cubic-Bezier interlocking tabs and blanks with 3D-lit edges and snap feedback. Choose from five real piece counts:
+• Easy — 12 pieces (4×3)
+• Normal — 24 pieces (6×4)
+• Medium — 48 pieces (8×6)
+• Hard — 96 pieces (12×8)
+• Expert — 200 pieces (20×10)
+
+Five Distinct Game Modes
+• Classic — Solve at your pace with timer, score, stars, and hints.
+• Timed — Beat the countdown clock for bonus points.
+• Relax — No clock pressure and unlimited hints.
+• Daily — A fresh locally selected offline puzzle every calendar day.
+• Challenge — Piece rotation locked on, limited hints, and a 1.5× score multiplier.
+
+Helpful Tabletop Tools
+• Drag-and-drop pieces directly from the tray onto the board.
+• Automatic snapping when pieces reach the correct position upright.
+• Optional 90° piece rotation.
+• Pinch or button zoom and pan for large 96–200 piece boards.
+• Edge-piece sorting to build your border frame first.
+• Expandable reference photo preview and optional faint ghost guide.
+• Hint spotlight and auto-place option.
+• Synthesized offline sound effects with quick mute toggle.
+• Automatic progress saving, completion records, star ratings, and 11 offline achievements.
+
+Privacy First — 100% Offline & Zero Permissions
+• No internet connection required.
+• No INTERNET, storage, camera, location, contacts, or microphone permissions.
+• No ads, no accounts, no analytics, and no tracking SDKs.
+• Your saved puzzles and scores stay safely inside your device's private storage.
+
+------------------------------------------------------------
+[APP CATEGORY & TAGS]
+Type: Game
+Category: Puzzle
+Suggested Tags: Jigsaw puzzle, Offline, Casual, Single player, Photo puzzle
+
+------------------------------------------------------------
+[CONTENT RATING (IARC) QUESTIONNAIRE GUIDE]
+• Violence / Gore / Horror: No
+• Sexual Content / Nudity: No
+• Profanity / Crude Humor: No
+• Drugs / Alcohol / Tobacco: No
+• Gambling / Simulated Gambling: No
+• User-to-User Interaction / Chat: No
+• Location Sharing: No
+• Digital Purchases / Ads: No
+Expected Rating: Everyone / PEGI 3 (determined officially by IARC inside Play Console)
+
+------------------------------------------------------------
+[DATA SAFETY QUESTIONNAIRE GUIDE]
+• Does your app collect or share any of the required user data types? -> NO
+• Is all of the user data collected by your app encrypted in transit? -> Not applicable (no data transmitted)
+• Do you provide a way for users to request data deletion? -> Not applicable (users can reset local data in Settings -> Reset Data)
+• Independent Security Review / Privacy Policy URL: Host privacy-policy.html on GitHub Pages, Netlify, Firebase Hosting, or your own HTTPS domain and paste the public URL in Play Console.
+
+------------------------------------------------------------
+[CONTACT DETAILS]
+Email: searxking@gmail.com
+Package ID (verify uniqueness in Play Console before release): com.aistudio.searxpuzzle.qzvrkt

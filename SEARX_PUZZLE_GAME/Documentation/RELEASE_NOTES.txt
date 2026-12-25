@@ -1,0 +1,10 @@
+<en-US>
+Searx Puzzle v1.0.0 — Initial Offline Release
+
+• 18 bundled high-resolution WebP photo jigsaw puzzles (9 Animals, 9 Humans).
+• True interlocking cubic-Bezier pieces across 5 difficulties: 12, 24, 48, 96, and 200 pieces.
+• 5 game modes: Classic, Timed, Relax, Daily Puzzle, and Challenge (rotation ON).
+• Drag-and-drop snapping, zoom & pan, edge sorting, hints, reference preview, and offline sound effects.
+• Automatic local progress saving, stars, and 11 achievements.
+• 100% offline with zero Android permissions and no ads.
+</en-US>

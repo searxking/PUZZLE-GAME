@@ -1,0 +1,48 @@
+============================================================
+SEARX PUZZLE GAME — VERIFIED TESTING REPORT
+============================================================
+
+Date: December 25, 2026
+Package: com.aistudio.searxpuzzle.qzvrkt
+Environment: Cloud Linux container (NO Android Emulator / NO ADB available)
+
+VERIFIED AUTOMATED CHECKS (ACTUALLY RUN & PASSED):
+------------------------------------------------------------
+1. Gradle Compilation (:app:compileDebugKotlin & assembleDebug):
+   Status: PASSED (clean build, zero errors)
+
+2. Robolectric & JUnit Test Suite (SearxPuzzleTest — 10 tests):
+   Command: ./gradlew :app:testDebugUnitTest --tests "com.example.SearxPuzzleTest"
+   Result:  10 tests run, 0 failures, 0 errors, 0 skipped
+   Verified assertions:
+   - app declares zero android.permission.* permissions in manifest
+   - app name matches "Searx Puzzle"
+   - catalog contains balanced 9 Animals + 9 Humans (18 bundled photos)
+   - all 5 difficulties match exact piece counts (12, 24, 48, 96, 200)
+   - jigsaw topology generates complementary interlocking tabs & flat borders
+   - snapping requires proximity AND upright (0 deg) rotation
+   - JSON serialization roundtrip preserves exact piece progress
+   - daily puzzle selector is deterministic offline per calendar date
+   - edge sorting and hint selection behave accurately
+   - Challenge mode yields higher score multiplier than Classic
+
+3. Merged AndroidManifest.xml Check:
+   File: app/build/intermediates/merged_manifest/debug/processDebugMainManifest/AndroidManifest.xml
+   Result:
+   - android.permission.* permissions: NONE (0)
+   - Internal signature permission present (auto-injected by AndroidX Core):
+     com.aistudio.searxpuzzle.qzvrkt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+   - INTERNET, ACCESS_NETWORK_STATE, STORAGE, CAMERA, LOCATION, CONTACTS,
+     MICROPHONE, NOTIFICATIONS, VIBRATE: ALL ABSENT
+
+4. Play Store Graphic Dimension Verification (ImageMagick identify):
+   - App_Icon_512x512.png:         512x512 PNG (sRGB)
+   - Feature_Graphic_1024x500.png: 1024x500 PNG (sRGB)
+
+NOT RUN IN THIS CONTAINER (TEST ON A REAL ANDROID DEVICE BEFORE RELEASE):
+------------------------------------------------------------
+- Real-device touch drag latency & multi-touch pinch zoom on 200-piece Expert mode
+- AudioTrack sound playback volume & mute behavior across phone speakers
+- Orientation / foldable / tablet visual QA & screenshot capture
+- Airplane-mode real-device install & cold-start verification
+- Signed Release AAB upload test inside Google Play Internal Testing track

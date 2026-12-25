@@ -1,0 +1,47 @@
+============================================================
+SEARX PUZZLE GAME — SIGNING & KEYSTORE GUIDE
+============================================================
+
+IMPORTANT SECURITY NOTICE:
+Do NOT commit your .jks keystore or passwords to GitHub or public folders.
+Never share your keystore passwords in documentation or source code.
+
+Step 1: Generate a Real Upload Keystore (run locally in Terminal / Android Studio)
+--------------------------------------------------------------------------------
+keytool -genkeypair -v \
+  -keystore searx-puzzle-upload.jks \
+  -alias upload \
+  -keyalg RSA \
+  -keysize 2048 \
+  -validity 10000
+
+(Save searx-puzzle-upload.jks inside a secure encrypted backup location AND
+keep a copy in Signing_Keystore/ only on your private machine.)
+
+Step 2: Configure Environment Variables (Recommended)
+--------------------------------------------------------------------------------
+This project's app/build.gradle.kts already reads release signing from env vars:
+  KEYSTORE_PATH=/absolute/path/to/searx-puzzle-upload.jks
+  STORE_PASSWORD=your_store_password
+  KEY_PASSWORD=your_key_password
+
+(Or use Android Studio -> Build -> Generate Signed Bundle / APK... and select
+your .jks file directly with the GUI wizard.)
+
+Step 3: Build Signed Release AAB (for Google Play Console) & APK
+--------------------------------------------------------------------------------
+./gradlew :app:bundleRelease
+  -> Output: app/build/outputs/bundle/release/app-release.aab
+
+./gradlew :app:assembleRelease
+  -> Output: app/build/outputs/apk/release/app-release.apk
+
+Copy the resulting signed files into:
+  SEARX_PUZZLE_GAME/Release_AAB/
+  SEARX_PUZZLE_GAME/Release_APK/
+
+Step 4: Enable Google Play App Signing
+--------------------------------------------------------------------------------
+When creating the app in Google Play Console, opt into Play App Signing.
+Google protects the final app signing key while your .jks acts as your Upload Key.
+Back up BOTH the .jks file and its passwords in at least two offline/encrypted locations.

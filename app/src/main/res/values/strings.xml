@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Searx Puzzle</string>
+    <string name="game_full_title">SEARX PUZZLE GAME</string>
+    <string name="tagline">Offline Photo Jigsaw</string>
+</resources>

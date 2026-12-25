@@ -1,0 +1,27 @@
+============================================================
+SEARX PUZZLE GAME — BUILD INSTRUCTIONS
+============================================================
+
+Requirements:
+- Android Studio (latest stable supporting AGP 9.1.1 / Gradle Kotlin DSL)
+- JDK 17+ (managed automatically by Android Studio)
+- Internet only needed once during Gradle dependency download (the finished
+  app runs 100% offline with zero network permissions).
+
+1. Export the Project
+   In AI Studio, export the project as a ZIP (or push to GitHub) and open the
+   extracted root folder in Android Studio.
+
+2. Sync Gradle
+   Let Android Studio finish syncing dependencies from gradle/libs.versions.toml.
+
+3. Build & Run Locally
+   - Debug APK:   ./gradlew :app:assembleDebug
+   - Unit Tests:  ./gradlew :app:testDebugUnitTest
+   - Release AAB: ./gradlew :app:bundleRelease   (requires signing env vars)
+   - Release APK: ./gradlew :app:assembleRelease (requires signing env vars)
+
+4. Verify Zero Permissions Before Upload
+   Inspect the merged manifest at:
+     app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml
+   Confirm there are NO android.permission.* entries.

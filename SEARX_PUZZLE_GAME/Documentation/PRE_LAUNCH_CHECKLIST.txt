@@ -1,0 +1,50 @@
+============================================================
+SEARX PUZZLE GAME — GOOGLE PLAY PRE-LAUNCH CHECKLIST
+============================================================
+
+Honest note: No one can guarantee Google Play approval in advance.
+Complete every item below before submitting for production review:
+
+[ ] 1. Verify App Name & Package Name Availability
+       Check Play Console to confirm "Searx Puzzle" and package ID
+       "com.aistudio.searxpuzzle.qzvrkt" are unique and free of trademarks.
+
+[ ] 2. Host privacy-policy.html on a Public HTTPS URL
+       Upload SEARX_PUZZLE_GAME/Privacy_Policy/privacy-policy.html to
+       GitHub Pages, Netlify, Cloudflare Pages, or your own domain and
+       paste the live HTTPS link in Play Console -> App Content -> Privacy Policy.
+
+[ ] 3. Capture Genuine Device Screenshots (Required by Play Console)
+       Upload at least 2 (recommended 4–8) real screenshots from a phone:
+       - Main Menu
+       - Animals Category / Humans Category
+       - Active Jigsaw Gameplay (with interlocking photo pieces)
+       - Puzzle Completed screen
+       (Optional: add 7-inch & 10-inch tablet screenshots in Tablet_Screenshots/.)
+
+[ ] 4. Generate Your Personal Release Upload Keystore (.jks)
+       Follow SIGNING_GUIDE.txt (or use AI Studio's Export APK/AAB menu).
+       Build and test the signed app-release.aab on Internal Testing first.
+
+[ ] 5. Complete Play Console App Content Declarations
+       - App Access: All features available without login
+       - Ads: No, does not contain ads
+       - Content Rating (IARC): Use answers from STORE_LISTING.txt
+       - Target Audience: Family-friendly / verify exact age bands accurately
+       - Data Safety: No data collected or shared (use STORE_LISTING.txt)
+       - Government / Financial / Health apps: No
+
+[ ] 6. Real-Device QA (Offline Airplane Mode)
+       Install the release build on a real Android phone with Wi-Fi and mobile
+       data turned OFF. Test all 5 difficulties (including 200-piece Expert),
+       pause/resume, hints, sound mute, and progress saving after closing app.
+
+[ ] 7. Closed Testing Requirement (New Personal Developer Accounts)
+       If your Google Play developer account is a new personal account, Google
+       currently requires running a closed test (typically 12+ opted-in testers
+       for 14 continuous days) before applying for Production access.
+
+[ ] 8. Image Licensing Review
+       Review all bundled puzzle photos in app/src/main/res/drawable-nodpi/
+       before expanding the collection. Never add copyrighted images without
+       a valid license. (Current build includes 18 original AI-generated photos.)
